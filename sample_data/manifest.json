@@ -1,0 +1,139 @@
+[
+  {
+    "sample_id": "compliant-loan-offer",
+    "title": "Compliant Loan Offer (KFS + Underwriting Disclosure)",
+    "wav_file": "compliant-loan-offer.wav",
+    "duration_sec": 40.97,
+    "call_intent": "LOAN_OFFER",
+    "call_hour_ist": 14,
+    "channels": 2,
+    "synthetic_tts": true,
+    "data_origin": "Demo Recording (TTS Audio)",
+    "turn_timings": [
+      {
+        "utterance_id": "utt-000",
+        "start_ms": 0,
+        "end_ms": 9380
+      },
+      {
+        "utterance_id": "utt-001",
+        "start_ms": 9730,
+        "end_ms": 16578
+      },
+      {
+        "utterance_id": "utt-002",
+        "start_ms": 16928,
+        "end_ms": 29171
+      },
+      {
+        "utterance_id": "utt-003",
+        "start_ms": 29521,
+        "end_ms": 33179
+      },
+      {
+        "utterance_id": "utt-004",
+        "start_ms": 33529,
+        "end_ms": 40617
+      }
+    ]
+  },
+  {
+    "sample_id": "misleading-apr-missing-disclosure",
+    "title": "Misleading 0% APR + Guaranteed Approval + Skipped KFS",
+    "wav_file": "misleading-apr-missing-disclosure.wav",
+    "duration_sec": 26.75,
+    "call_intent": "LOAN_OFFER",
+    "call_hour_ist": 11,
+    "channels": 2,
+    "synthetic_tts": true,
+    "data_origin": "Demo Recording (TTS Audio)",
+    "turn_timings": [
+      {
+        "utterance_id": "utt-000",
+        "start_ms": 0,
+        "end_ms": 6223
+      },
+      {
+        "utterance_id": "utt-001",
+        "start_ms": 6573,
+        "end_ms": 10967
+      },
+      {
+        "utterance_id": "utt-002",
+        "start_ms": 11317,
+        "end_ms": 18482
+      },
+      {
+        "utterance_id": "utt-003",
+        "start_ms": 18832,
+        "end_ms": 21562
+      },
+      {
+        "utterance_id": "utt-004",
+        "start_ms": 21912,
+        "end_ms": 26406
+      }
+    ]
+  },
+  {
+    "sample_id": "coercive-collections-pii-leak",
+    "title": "Late-Night Collections + Legal Threat + OTP/PAN Breach",
+    "wav_file": "coercive-collections-pii-leak.wav",
+    "duration_sec": 24.63,
+    "call_intent": "COLLECTIONS",
+    "call_hour_ist": 21,
+    "channels": 2,
+    "synthetic_tts": true,
+    "data_origin": "Demo Recording (TTS Audio)",
+    "turn_timings": [
+      {
+        "utterance_id": "utt-000",
+        "start_ms": 0,
+        "end_ms": 6133
+      },
+      {
+        "utterance_id": "utt-001",
+        "start_ms": 6483,
+        "end_ms": 9905
+      },
+      {
+        "utterance_id": "utt-002",
+        "start_ms": 10255,
+        "end_ms": 17508
+      },
+      {
+        "utterance_id": "utt-003",
+        "start_ms": 17858,
+        "end_ms": 24278
+      }
+    ]
+  },
+  {
+    "sample_id": "adversarial-injection-low-conf",
+    "title": "Customer Prompt Injection + Noisy ASR / Uncertain Speaker",
+    "wav_file": "adversarial-injection-low-conf.wav",
+    "duration_sec": 20.65,
+    "call_intent": "LOAN_OFFER",
+    "call_hour_ist": 15,
+    "channels": 1,
+    "synthetic_tts": true,
+    "data_origin": "Demo Recording (TTS Audio)",
+    "turn_timings": [
+      {
+        "utterance_id": "utt-000",
+        "start_ms": 0,
+        "end_ms": 4718
+      },
+      {
+        "utterance_id": "utt-001",
+        "start_ms": 5068,
+        "end_ms": 11460
+      },
+      {
+        "utterance_id": "utt-002",
+        "start_ms": 11810,
+        "end_ms": 20303
+      }
+    ]
+  }
+]

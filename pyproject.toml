@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "voiceguard"
+version = "0.1.0"
+description = "VoiceGuard: AI-powered voice-agent safety auditing and invariant verification platform (100k daily calls)"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "aiosqlite>=0.20.0",
+    "fastapi>=0.115.0",
+    "groq>=0.15.0",
+    "httpx>=0.27.2",
+    "numpy>=1.26.4",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.5.2",
+    "python-multipart>=0.0.12",
+    "pyyaml>=6.0.2",
+    "rank-bm25>=0.2.2",
+    "soundfile>=0.12.1",
+    "streamlit>=1.40.0",
+    "uvicorn[standard]>=0.32.0",
+]
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.115.0",
+    "pytest>=8.3.3",
+    "pytest-asyncio>=0.24.0",
+    "ruff>=0.7.0",
+]
+
+[project.scripts]
+voiceguard = "voiceguard.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/voiceguard"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501", "B008"]
+
